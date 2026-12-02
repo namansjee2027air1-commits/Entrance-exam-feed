@@ -1,0 +1,12 @@
+{
+  "updates": [
+    {
+      "id": "jee-main",
+      "source": "https://jeemain.nta.nic.in/",
+      "sourceLabel": "Official JEE Main notice",
+      "fields": {
+        "citySlip": "2026-12-30"
+      }
+    }
+  ]
+}
